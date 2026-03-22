@@ -6,7 +6,8 @@ const modelSelect = document.getElementById("model-select");
 const countSelect = document.getElementById("count-select");
 const ratioSelect = document.getElementById("ratio-select");
 const gridGallery = document.querySelector(".gallery-grid");
-const API_KEY = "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";
+// const API_KEY = process.env.HF_TOKEN;
+const API_KEY = "";
 const generateBtn = document.querySelector(".generate-btn");
 
 const examplePrompts = [
